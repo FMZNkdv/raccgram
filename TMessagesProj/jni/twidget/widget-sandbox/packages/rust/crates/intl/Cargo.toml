@@ -1,0 +1,16 @@
+[package]
+name = "twidget_intl"
+description = "widget-sandbox's twidget::BasicIntl: the engine's own en-US Intl fallback, byte for byte the C++'s answers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+twidget_json = { path = "../json" }
+
+[dev-dependencies]
+twidget_testkit = { path = "../testkit" }
